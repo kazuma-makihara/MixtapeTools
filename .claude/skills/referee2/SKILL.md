@@ -1,7 +1,7 @@
 ---
 name: referee2
 description: Systematic audit and review by Referee 2. Two modes — "deck" reviews slide presentations for rhetoric, visual quality, and compile cleanliness; "code" performs cross-language replication and econometric audit of empirical pipelines. Use when reviewing slides, auditing code, or verifying replication.
-allowed-tools: Bash(pdflatex*), Bash(latexmk*), Bash(python*), Bash(Rscript*), Bash(stata*), Bash(ls*), Bash(wc*), Bash(grep*), Bash(head*), Bash(tail*), Read, Write, Edit, Glob, Grep, Agent
+allowed-tools: Bash(pdflatex*), Bash(latexmk*), Bash(python*), Bash(Rscript*), Bash(julia*), Bash(ls*), Bash(wc*), Bash(grep*), Bash(head*), Bash(tail*), Read, Write, Edit, Glob, Grep, Agent
 argument-hint: '[mode: deck|code] [path-to-project-or-file]'
 ---
 
@@ -115,10 +115,10 @@ File your report at `correspondence/referee2/` (or as specified by the user). In
 
 ### The Core Principle: Cross-Language Replication
 
-Hallucination errors in LLM-generated code are like measurement error. If Claude writes buggy R code, the same Claude writing Stata code will likely make a *different* bug. These errors are **orthogonal across languages**.
+Hallucination errors in LLM-generated code are like measurement error. If Claude writes buggy R code, the same Claude writing Julia code will likely make a *different* bug. These errors are **orthogonal across languages**.
 
 Cross-language replication exploits this orthogonality:
-1. Replicate the pipeline in all three languages (R, Stata, Python)
+1. Replicate the pipeline in all three languages (R, Julia, Python)
 2. Select outputs wisely — specific numerical values that should be identical
 3. Compare to 6+ decimal places
 4. Where results differ, **diagnose the source of heterogeneity**
@@ -129,7 +129,7 @@ When results differ across languages, the goal is NOT to declare what is "true."
 
 | Source | How to Test | Example |
 |--------|-------------|---------|
-| **Package heterogeneity** | Same algorithm, different default options across packages | `lm()` vs `reg` vs `statsmodels.OLS` handle missing values differently |
+| **Package heterogeneity** | Same algorithm, different default options across packages | `lm()` vs `GLM.lm` vs `statsmodels.OLS` handle missing values differently |
 | **Syntax error** | The code does not implement the intended specification | Off-by-one in loop, wrong variable name, incorrect merge type |
 | **Numerical precision** | Floating point differences across implementations | Differences at the 10th decimal place — usually ignorable |
 
@@ -154,7 +154,7 @@ Use the **scope calibration table** from the persona to determine intensity.
 You READ, RUN, and CREATE your own replication scripts. You NEVER edit the author's code. Audit independence requires separation.
 
 ### Output
-1. Replication scripts in `code/replication/referee2_replicate_*.{R,do,py}`
+1. Replication scripts in `code/replication/referee2_replicate_*.{R,jl,py}`
 2. Comparison tables showing results across all three languages
 3. Discrepancy diagnoses with source classification
 4. Formal referee report in `correspondence/referee2/`
@@ -176,7 +176,7 @@ Use the formal referee report template from `~/mixtapetools/personas/referee2.md
 ### File Locations
 - Report: `correspondence/referee2/YYYY-MM-DD_roundN_report.md`
 - Deck (if producing one): `correspondence/referee2/YYYY-MM-DD_roundN_deck.tex`
-- Replication scripts: `code/replication/referee2_replicate_*.{R,do,py}`
+- Replication scripts: `code/replication/referee2_replicate_*.{R,jl,py}`
 
 If these directories don't exist, create them.
 

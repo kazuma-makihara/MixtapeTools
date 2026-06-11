@@ -24,7 +24,7 @@ Create a new research project folder with Scott's standard structure.
 ├── code/
 │   ├── R/
 │   ├── python/
-│   └── stata/
+│   └── julia/
 ├── data/
 │   ├── raw/               # Original source data (never modify)
 │   └── clean/             # Cleaned/merged datasets
@@ -49,7 +49,7 @@ Create a new research project folder with Scott's standard structure.
 
 3. **Create directory structure**
    ```bash
-   mkdir -p [project-name]/{code/{R,stata,python},data/{raw,clean},output/{figures,tables},documents,decks,notes,progress_logs}
+   mkdir -p [project-name]/{code/{R,julia,python},data/{raw,clean},output/{figures,tables},documents,decks,notes,progress_logs}
    ```
 
 4. **Create CLAUDE.md from template**
@@ -74,7 +74,7 @@ Create a new research project folder with Scott's standard structure.
    ├── code/
    │   ├── R/                 # R scripts
    │   ├── python/            # Python scripts
-   │   └── stata/             # Stata do-files
+   │   └── julia/             # Julia scripts
    ├── data/
    │   ├── raw/               # Original source data (never modify these)
    │   └── clean/             # Cleaned and merged datasets
@@ -154,7 +154,7 @@ texas-fertility-study/
 ├── code/
 │   ├── R/
 │   ├── python/
-│   └── stata/
+│   └── julia/
 ├── data/
 │   ├── raw/
 │   └── clean/

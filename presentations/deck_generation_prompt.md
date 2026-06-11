@@ -22,7 +22,7 @@ I then want you to take [THE CONTENT: e.g., "the first deck" / "my lecture notes
 
 I want you to emphasize a new rhetoric of the same subject matter and key learning points but maintaining my pedagogy as you detect it.
 
-I want [CODE LANGUAGE: R/Python/Stata] scripts embedded in the decks, and also new [CODE LANGUAGE] scripts accompanying it so that I can do walk-throughs and provide those scripts to students.
+I want [CODE LANGUAGE: R/Python/Julia] scripts embedded in the decks, and also new [CODE LANGUAGE] scripts accompanying it so that I can do walk-throughs and provide those scripts to students.
 
 Remember: to me a deck must be beautiful, it must have a consistent narrative flow that nonetheless maintains technical rigor, it must have beautiful slides with optimal cognitive density across all slides — a smooth delivery, not overloaded at the slide level, but distributed and balanced well so that slides do not become too dense — and I want beautiful figures and beautiful tables as I care about the visualization of data.
 
@@ -189,10 +189,10 @@ Emphasize the identification strategy and key results.
 
 ### For Different Code Languages
 
-**Stata:**
+**Julia:**
 ```
-I want Stata do-files embedded in the decks...
-figures based on Stata graph export (png)...
+I want Julia scripts embedded in the decks...
+figures based on Plots/Makie savefig output (png)...
 ```
 
 **Python:**

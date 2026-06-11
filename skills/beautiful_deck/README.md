@@ -13,7 +13,7 @@
 1. **Triage** — gathers the audience, content source, aesthetic path, code language, output format, and one-sentence takeaway before touching any slides.
 2. **Design an original theme** — builds a custom `.sty` or preamble tuned to the audience. Never boilerplate. A reader should not be able to guess what theme package is underneath.
 3. **Design the narrative arc** — writes a one-page outline enforcing the pedagogical movement `Narrative → Application → Picture → Codeblock → Technical`. Shows the outline to the user for approval before writing any slides.
-4. **Generate figures and tables code-first** — writes standalone R / Python / Stata scripts, runs them, saves figures and tables, and only then writes the `\includegraphics{}` and `\input{}` calls in the deck.
+4. **Generate figures and tables code-first** — writes standalone R / Python / Julia scripts, runs them, saves figures and tables, and only then writes the `\includegraphics{}` and `\input{}` calls in the deck.
 5. **Write the slides** — one idea per slide, assertion titles, no wall of sentences, MB/MC equivalence across the deck, and **safe TikZ generation from the start** (Step 4.4 — see below).
 6. **Compile and fix warnings** — runs the compile loop until `Overfull`, `Underfull`, font, and fatal errors all return zero counts.
 7. **Run `/tikz`** — invokes the measurement-based visual collision audit to catch any *residual* TikZ collisions. Because Step 5 writes safe TikZ from the start, `/tikz` is a check, not a rescue mission.

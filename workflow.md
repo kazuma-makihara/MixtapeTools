@@ -112,7 +112,7 @@ This routine takes a minute or two but means Claude starts each session informed
 
 ## Cross-Software Replication: Catching Bugs Through Redundancy
 
-One of my most effective bug-catching strategies is **implementing the same analysis in multiple statistical software packages**—typically R and Stata, sometimes Python. This isn't about needing multiple languages; it's about exploiting orthogonal error structures.
+One of my most effective bug-catching strategies is **implementing the same analysis in multiple statistical software packages**—typically R and Julia, sometimes Python. This isn't about needing multiple languages; it's about exploiting orthogonal error structures.
 
 ### The Core Insight
 
@@ -123,21 +123,21 @@ When Claude writes code, it can make mistakes:
 - Wrong function syntax
 - Logical errors in conditional statements
 
-Here's the key observation: **the mistakes Claude makes in R and the mistakes Claude makes in Stata are largely independent.** They're orthogonal error vectors. A bug that Claude introduces when writing `dplyr` code is unlikely to be the same bug Claude introduces when writing equivalent Stata code.
+Here's the key observation: **the mistakes Claude makes in R and the mistakes Claude makes in Julia are largely independent.** They're orthogonal error vectors. A bug that Claude introduces when writing `dplyr` code is unlikely to be the same bug Claude introduces when writing equivalent `DataFrames.jl` code.
 
 ### Why This Works
 
-1. **Syntax errors are language-specific.** An R script that runs without errors proves nothing about whether the Stata script is correct, and vice versa. If both produce the same answer, both had to navigate their own syntax correctly.
+1. **Syntax errors are language-specific.** An R script that runs without errors proves nothing about whether the Julia script is correct, and vice versa. If both produce the same answer, both had to navigate their own syntax correctly.
 
-2. **Default behaviors differ.** R and Stata handle edge cases differently (NA propagation, factor ordering, floating point precision). If both arrive at the same answer, neither relied on a problematic default.
+2. **Default behaviors differ.** R and Julia handle edge cases differently (NA/`missing` propagation, factor/categorical ordering, floating point precision). If both arrive at the same answer, neither relied on a problematic default.
 
-3. **The implementation path is different.** In R, you might use `group_by() %>% summarize()`. In Stata, you might use `collapse`. These are conceptually equivalent but mechanically different. Same answer = same concept.
+3. **The implementation path is different.** In R, you might use `group_by() %>% summarize()`. In Julia, you might use `groupby() |> combine`. These are conceptually equivalent but mechanically different. Same answer = same concept.
 
 ### The Practice
 
 For any non-trivial data transformation or analysis:
 
-1. **Implement in R first** (or Stata—doesn't matter which is primary)
+1. **Implement in R first** (or Julia—doesn't matter which is primary)
 2. **Implement the same logic in the secondary language**
 3. **Export comparable outputs** (CSV tables, summary statistics)
 4. **Create a validation comparison** that shows:
@@ -285,7 +285,7 @@ Each decision affects the others. The exploratory dialogue approach helps surfac
 |-----------|-------------|
 | **Philosophy** | Thinking partner, not code generator |
 | **Memory** | External via markdown (Claude has amnesia) |
-| **Verification** | Cross-software replication (R = Stata = Python) |
+| **Verification** | Cross-software replication (R = Julia = Python) |
 | **Review** | Referee 2 protocol in fresh terminal |
 | **Documentation** | First-class output, not afterthought |
 | **Visualization** | Trust pictures over numbers |

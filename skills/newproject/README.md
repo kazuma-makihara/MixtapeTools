@@ -17,7 +17,7 @@ my-project-name/
 ├── code/
 │   ├── R/                 # R scripts
 │   ├── python/            # Python scripts
-│   └── stata/             # Stata do-files
+│   └── julia/             # Julia scripts
 ├── data/
 │   ├── raw/               # Original source data (never modify these)
 │   └── clean/             # Cleaned and merged datasets

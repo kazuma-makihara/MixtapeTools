@@ -466,7 +466,7 @@
           font=\bfseries] (r) at (0,0) {R};
     \node[rectangle, rounded corners=8pt, fill=RoyalBlue,
           minimum width=3cm, minimum height=2cm, text=white,
-          font=\bfseries] (stata) at (4.5,0) {Stata};
+          font=\bfseries] (julia) at (4.5,0) {Julia};
     \node[rectangle, rounded corners=8pt, fill=Lavender,
           minimum width=3cm, minimum height=2cm, text=white,
           font=\bfseries] (python) at (9,0) {Python};
@@ -475,7 +475,7 @@
     \node[circle, fill=Coral, minimum size=0.6cm, font=\tiny, text=white]
         at ([xshift=1cm,yshift=0.5cm]r.center) {bug A};
     \node[circle, fill=Sunset, minimum size=0.6cm, font=\tiny, text=white]
-        at ([xshift=-0.5cm,yshift=-0.5cm]stata.center) {bug B};
+        at ([xshift=-0.5cm,yshift=-0.5cm]julia.center) {bug B};
     \node[circle, fill=Danger, minimum size=0.6cm, font=\tiny, text=white]
         at ([xshift=0.8cm,yshift=-0.3cm]python.center) {bug C};
 
@@ -485,8 +485,8 @@
     \node[font=\large, text=Mint] at (4.5, -1.5) {?};
 
     % Key insight
-    \node[below=2cm of stata, text=Charcoal, font=\normalsize, text width=12cm, align=center] {
-        A bug in \texttt{dplyr} code is \emphcoral{unlikely} to be the same bug in Stata.\\[0.2cm]
+    \node[below=2cm of julia, text=Charcoal, font=\normalsize, text width=12cm, align=center] {
+        A bug in \texttt{dplyr} code is \emphcoral{unlikely} to be the same bug in Julia.\\[0.2cm]
         If all three produce the \emphmint{same answer}, you have \emphmint{high confidence}.
     };
 \end{tikzpicture}
@@ -543,7 +543,7 @@
     \node[inner sep=0pt] at (0,0) {
         \begin{tabular}{lccc}
             \toprule
-            \textbf{Check} & \textbf{R} & \textbf{Stata} & \textbf{Match?} \\
+            \textbf{Check} & \textbf{R} & \textbf{Julia} & \textbf{Match?} \\
             \midrule
             Sample rows & 5,234 & 5,234 & \textcolor{Success}{\faCheck} \\
             Mean age (treatment) & 31.7 & 31.7 & \textcolor{Success}{\faCheck} \\
@@ -675,7 +675,7 @@
 
     % Descriptions
     \node[font=\tiny, text=Charcoal, text width=2.2cm, align=center, below=0.3cm of a1] {Coding errors,\\missing values,\\merge diagnostics};
-    \node[font=\tiny, text=Charcoal, text width=2.2cm, align=center, below=0.3cm of a2] {R, Stata, Python\\match to 6\\decimal places};
+    \node[font=\tiny, text=Charcoal, text width=2.2cm, align=center, below=0.3cm of a2] {R, Julia, Python\\match to 6\\decimal places};
     \node[font=\tiny, text=Charcoal, text width=2.2cm, align=center, below=0.3cm of a3] {Replication\\package\\ready?};
     \node[font=\tiny, text=Charcoal, text width=2.2cm, align=center, below=0.3cm of a4] {Tables/figures\\from code or\\manual?};
     \node[font=\tiny, text=Charcoal, text width=2.2cm, align=center, below=0.3cm of a5] {Specification\\coherence,\\standard errors};
@@ -853,7 +853,7 @@
             \midrule
             Philosophy & Thinking partner, not code generator \\
             Memory & External via markdown (Claude has amnesia) \\
-            Verification & Cross-software: R = Stata = Python \\
+            Verification & Cross-software: R = Julia = Python \\
             Review & Referee 2 protocol in fresh terminal \\
             Documentation & First-class output, not afterthought \\
             Visualization & Trust pictures over numbers \\

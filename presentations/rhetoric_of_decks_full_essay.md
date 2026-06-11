@@ -126,7 +126,7 @@ This changes the rhetorical situation fundamentally. A deck designed solely to s
 
 ### The Tools of Visual Quantification
 
-A parallel technological development deserves attention: the tools that enable beautiful data visualization. The rise of statistical software with sophisticated graphics capabilities—R's ggplot2, Stata's twoway commands, Python's matplotlib and seaborn, LaTeX's TikZ for precise diagramming—has fundamentally changed what is possible on a slide.
+A parallel technological development deserves attention: the tools that enable beautiful data visualization. The rise of statistical software with sophisticated graphics capabilities—R's ggplot2, Julia's Plots and Makie, Python's matplotlib and seaborn, LaTeX's TikZ for precise diagramming—has fundamentally changed what is possible on a slide.
 
 These tools reflect deeper technological shifts: faster microprocessors, better graphics cards, higher-resolution displays, the democratization of design capabilities once reserved for specialists. A graduate student in 2024 can produce visualizations that would have required a professional graphics department in 1994.
 
