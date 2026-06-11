@@ -116,7 +116,7 @@ correspondence/referee2/
 Replication scripts created by Referee 2 are stored at:
 ```
 code/replication/
-├── referee2_replicate_main_results.do
+├── referee2_replicate_main_results.jl
 ├── referee2_replicate_main_results.R
 ├── referee2_replicate_main_results.py
 └── ...

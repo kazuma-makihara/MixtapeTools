@@ -18,7 +18,7 @@ Create a new research project folder with Scott's standard structure. This skill
 ├── code/
 │   ├── R/
 │   ├── python/
-│   └── stata/
+│   └── julia/
 ├── data/
 │   ├── raw/               # Original source data (never modify)
 │   └── clean/             # Cleaned/merged datasets
@@ -40,7 +40,7 @@ Create a new research project folder with Scott's standard structure. This skill
 
 3. **Create all directories:**
    ```bash
-   mkdir -p [project-name]/{code/{R,stata,python},data/{raw,clean},output/{figures,tables},documents,decks,notes,progress_logs}
+   mkdir -p [project-name]/{code/{R,julia,python},data/{raw,clean},output/{figures,tables},documents,decks,notes,progress_logs}
    ```
 
 4. **Copy CLAUDE.md** from `~/mixtapetools/claude/CLAUDE.md`:
@@ -66,7 +66,7 @@ Create a new research project folder with Scott's standard structure. This skill
    ├── code/
    │   ├── R/                 # R scripts
    │   ├── python/            # Python scripts
-   │   └── stata/             # Stata do-files
+   │   └── julia/             # Julia scripts
    ├── data/
    │   ├── raw/               # Original source data (never modify these)
    │   └── clean/             # Cleaned and merged datasets

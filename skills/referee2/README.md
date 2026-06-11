@@ -36,7 +36,7 @@ You invoke it after a project is complete, in a **fresh terminal** with a Claude
 Scrutinizes implementation for coding errors, missing value handling, merge diagnostics, and variable construction problems. Points to exact files and line numbers. Explains why each problem matters.
 
 ### Audit 2: Cross-Language Replication
-Creates independent replication scripts in two additional languages (R → Stata + Python, or Stata → R + Python, etc.) and compares results to 6+ decimal places. The key insight: if Claude wrote R code with a subtle bug, asking the same Claude to write Stata will likely produce a *different* bug — cross-language comparison exploits that orthogonality to surface errors that single-language audit misses.
+Creates independent replication scripts in two additional languages (R → Julia + Python, or Julia → R + Python, etc.) and compares results to 6+ decimal places. The key insight: if Claude wrote R code with a subtle bug, asking the same Claude to write Julia will likely produce a *different* bug — cross-language comparison exploits that orthogonality to surface errors that single-language audit misses.
 
 ### Audit 3: Directory & Replication Package Audit
 Checks folder structure, relative paths, naming conventions, master script, README, and dependencies. Scores replication readiness on a 1–10 scale. The standard: can a stranger reproduce this from scratch?

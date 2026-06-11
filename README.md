@@ -50,7 +50,7 @@ Before diving into specific tools, read my workflow document. It explains **how 
 |---------|---------------|
 | **Thinking partner, not code monkey** | Claude is a collaborator who reasons about problems, not just a code generator |
 | **External memory via markdown** | Claude has amnesia between sessions; markdown files provide institutional memory |
-| **Cross-software replication** | R = Stata = Python to 6 decimal places, or something is wrong |
+| **Cross-software replication** | R = Julia = Python to 6 decimal places, or something is wrong |
 | **Adversarial review (Referee 2)** | Fresh Claude instance audits your work; you can't grade your own homework |
 | **Verification through visualization** | Trust pictures over numbers; errors become visible |
 | **Documentation as first-class output** | If it's not documented, it didn't happen |
@@ -72,7 +72,7 @@ Referee 2 is a **health inspector for empirical research** — a systematic five
 | Audit | What It Does |
 |-------|--------------|
 | **Code Audit** | Coding errors, missing value handling, merge diagnostics, variable construction |
-| **Cross-Language Replication** | Replication scripts in 2 other languages (R/Stata/Python), results compared to 6 decimal places |
+| **Cross-Language Replication** | Replication scripts in 2 other languages (R/Julia/Python), results compared to 6 decimal places |
 | **Directory Audit** | Folder structure, relative paths, naming conventions — replication-package ready? |
 | **Output Automation Audit** | Are tables and figures programmatically generated or manually created? |
 | **Econometrics Audit** | Identification strategy, standard errors, fixed effects, parallel trends, first stage |
@@ -341,7 +341,7 @@ During estimation and analysis, focus entirely on whether the specification is c
 
 ### Trust But Verify (Heavily on Verify)
 
-AI makes confident mistakes. Cross-software replication (R = Stata = Python) catches bugs that single-language analysis misses. If results aren't identical to 6+ decimal places across implementations, something is wrong.
+AI makes confident mistakes. Cross-software replication (R = Julia = Python) catches bugs that single-language analysis misses. If results aren't identical to 6+ decimal places across implementations, something is wrong.
 
 ### Adversarial Review Requires Separation
 
@@ -381,7 +381,7 @@ When you have results worth checking:
 
 1. Open a **new terminal** (fresh context is essential)
 2. Paste the contents of `personas/referee2.md`
-3. Say: "Please audit and replicate the project at [path]. Primary language is [R/Stata/Python]."
+3. Say: "Please audit and replicate the project at [path]. Primary language is [R/Julia/Python]."
 4. Respond to the referee report (fix or justify each concern)
 5. Iterate until verdict is Accept
 
@@ -402,7 +402,7 @@ your_project/
 │       └── ...
 ├── code/
 │   ├── R/                    # Author's code (ONLY author modifies)
-│   ├── stata/
+│   ├── julia/
 │   ├── python/
 │   └── replication/          # Referee 2's replication scripts
 ├── data/

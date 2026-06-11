@@ -1,6 +1,6 @@
 ---
 name: beautiful_deck
-description: End-to-end beautiful Beamer deck creation. Designs an original Beamer theme tailored to a specific audience, restructures existing content via the Rhetoric of Decks (ethos / pathos / logos), generates figures and tables from R/Python/Stata code first, embeds code blocks in the deck, produces standalone walkthrough scripts, compiles to zero warnings, runs /tikz for visual collision cleanup, and dispatches a graphics-only audit agent for label and coordinate checks. Use when creating a presentation from scratch or restructuring existing content into a new beautiful deck.
+description: End-to-end beautiful Beamer deck creation. Designs an original Beamer theme tailored to a specific audience, restructures existing content via the Rhetoric of Decks (ethos / pathos / logos), generates figures and tables from R/Python/Julia code first, embeds code blocks in the deck, produces standalone walkthrough scripts, compiles to zero warnings, runs /tikz for visual collision cleanup, and dispatches a graphics-only audit agent for label and coordinate checks. Use when creating a presentation from scratch or restructuring existing content into a new beautiful deck.
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, Task
 argument-hint: [content-path-or-description]
 ---
@@ -47,7 +47,7 @@ Two paths. Pick ONE:
 **Path B: Original, audience-specific design.** You design something new — a palette, a frame-title style, a TikZ accent system — tuned to this specific audience. This is the default when Scott says "design for me an original Beamer style." Do NOT reuse a previous deck's theme. You are creating something new.
 
 ### Q4: Which code language for figures and tables?
-R (ggplot2 + xtable/kable), Python (matplotlib/seaborn + pandas to LaTeX), or Stata (graph export png + esttab). Pick ONE for the whole deck.
+R (ggplot2 + xtable/kable), Python (matplotlib/seaborn + pandas to LaTeX), or Julia (Plots/Makie savefig + RegressionTables.jl). Pick ONE for the whole deck.
 
 ### Q5: Output format — Beamer (default) or something else?
 
@@ -258,7 +258,7 @@ Each script must run on its own without depending on other scripts. A student sh
 - Figure or table export at the bottom
 - No shared state between scripts
 
-### 3.2 Figure principles (applies to R, Python, or Stata)
+### 3.2 Figure principles (applies to R, Python, or Julia)
 
 - **One message per figure.** If you can't state the takeaway in one sentence, the figure is too complex.
 - **Title states the finding** (not the chart type). "Markups fell fastest at the 95th percentile" not "Markup distribution over time".
